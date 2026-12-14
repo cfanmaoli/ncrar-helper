@@ -11,8 +11,8 @@ set -e
 
 CUR_DIR=$( cd "$( dirname "$0" )" >/dev/null 2>&1 && pwd )
 VENDOR_DIR="${CUR_DIR}/../vendor"
-UNRAR_VERSION=7.3.2
-UNRAR_SHA256=f61a1160d6e2ebbda2ad353c8e82f62ab4312f97fde23c6c2c982d25e0014f99
+UNRAR_VERSION=7.3.3
+UNRAR_SHA256=d4221a218c58be33154e0aba4249b6f5eb022e9f72fa7ba3d61906f63be8c970
 
 mkdir -p "${VENDOR_DIR}"
 cd "${VENDOR_DIR}"

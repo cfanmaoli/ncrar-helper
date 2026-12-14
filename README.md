@@ -50,7 +50,7 @@ application's built-in libarchive reader.
 ## Building
 
     brew install wget                     # only needed for the UnRAR download
-    scripts/bootstrap-unrar.sh            # downloads UnRAR 7.3.2 and verifies its pinned SHA256
+    scripts/bootstrap-unrar.sh            # downloads UnRAR 7.3.3 and verifies its pinned SHA256
     cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_ARCHITECTURES=arm64
     cmake --build build
 
